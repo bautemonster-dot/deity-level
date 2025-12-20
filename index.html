@@ -1,10 +1,45 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Mi app</title>
+  <title>Deity Level</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>¡Ya funciona GitHub Pages! 🎉</h1>
+
+<h1>🔥 Deity Level 🔥</h1>
+<p>Become a Deity through discipline and strength.</p>
+
+<section>
+  <h2>🍽 Food Log</h2>
+  <input type="text" placeholder="Food name">
+  <button onclick="scanBarcode()">Scan Barcode</button>
+  <button onclick="takePhoto()">Take Food Photo</button>
+  <p id="foodResult"></p>
+</section>
+
+<section>
+  <h2>💪 Workout Log</h2>
+  <input type="text" placeholder="Exercise">
+  <input type="number" placeholder="Sets">
+  <input type="number" placeholder="Reps">
+  <input type="number" placeholder="Weight (kg)">
+  <button onclick="logWorkout()">Save Workout</button>
+  <p id="workoutResult"></p>
+</section>
+
+<section>
+  <h2>🧬 Body Level</h2>
+  <p class="level" id="level">Level 1 – Beginner</p>
+  <button onclick="scanBody()">Scan Body Photo</button>
+</section>
+
+<section>
+  <h2>⭐ Premium</h2>
+  <p>Get a perfect AI-generated training plan.</p>
+  <button onclick="premium()">Go Premium</button>
+</section>
+
+<script src="script.js"></script>
 </body>
 </html>
